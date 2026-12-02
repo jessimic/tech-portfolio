@@ -23,13 +23,13 @@ Jessie working with IAIFI Summer School student during their tutorial |
     - When: August 2023 - present
     - Where: DUNE Collaboration Meeting
     - What: Single-handedly developed program that aims to support new DUNE collaborators, creates new connections for people only attending virtually, and ex networking for long-time collaborators. Developed form to facilitate matching, gather interest before each collaboration meeting (3 times a year), and make matches (separating virtual & in-person attendees) in groups of 2-3. Coordinate “meet & greet” session for matched Buddies to network during the collaboration meeting. Program and survey used by IceCube collaborator to bring to the IceCube collaboration meetings.
-* [Portrait of a Scientist](poas.md) Visibility Project
+* [Elements of STEM](elements.md) Visibility Project
     - When: August 2020 - present
     - Where: Virtual and In Person at Various Conferences
     - What: Deconstruct stereotypes about who is & can be a scientist by showing multifaceted scientific identities. Assemble submissions completing the phrase "I am a scientist and I also..." at conferences and meetings. Design photo collages and video montages.
 
 ## Teaching and Mentoring
-* Research Mentor for 2 Graduate and 8 Undergraduate Students **[Higher Ed]**
+* Research Mentor for 3 Graduate and 10 Undergraduate Students **[Higher Ed]**
     - When: May 2019 - present
     - Where: Virtual, Tufts University (Medford, MA), Michigan State University (East Lansing, MI)
     - What: Define projects for students from various backgrounds & experience to improve neutrino experiments. Met weekly to regularly check on their progress, answer questions, and be available for mentoring. Supported student’s growth through encouraging talks, posters, & other undergraduate research programs.
