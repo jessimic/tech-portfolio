@@ -3,7 +3,7 @@ id: about
 title: About
 ---
 
-Dr. Jessie Micallef (they/them) is dedicated to adapting machine learning tools to further learning and research. They aim to contribute to a high impact output with products that directly support learners, educators, and researchers. They bring a unique perspective informed by experiences in mentoring, teaching, creating programs that bolster the scientific community, and engaging with science education research on the latest successful pedagogy. 
+Dr. Jessie Micallef (they/them) wants to uncover the mysteries that neutrinos, an abundant but oddly behaving particle, pose while adapting machine learning tools to further this research. They enjoy computational problem solving and finding new ways to explore and present data. They are dedicated to creating a welcoming and thriving scientific community through mentoring, curating community networking, creating programs that support and celebrate different backgrounds, teaching, and engaging with science education research on the latest successful pedagogy. 
 
 Jessie with a graphic they commissioned explaining standard model of particle physics |
 :-------------------------: |
