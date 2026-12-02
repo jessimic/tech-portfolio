@@ -67,6 +67,10 @@ Jessie working with IAIFI Summer School student during their tutorial |
   - What: Taught 20 students in introductory physics labs with mechanics, electromagnetics, and optics experiments. Provided written feedback and grades to focus improvement on scientific skills relevant to all STEM fields.
 
 ## Diversity, Equity, and Inclusion Engagement in Science
+* Community Engagement and Development Committee for DUNE
+    - When: July 2026 - present
+    - Where: Deep Underground Neutrino Experiment (DUNE) Collaboration
+    - What: Address collaboration policies and concerns to bolster our inclusivity, including analyzing climate survey
 * Social Office Hours Program for MicroBooNE Collaboration Meeting
     - When: August 2025 - present
     - Where: Virtual after MicroBooNE Collaboration Meeting
